@@ -1,5 +1,7 @@
+### Inheritance
 Inheritance is an important pillar of OOP(Object-Oriented Programming). It is the mechanism in java by which one class is allowed to inherit the features(fields and methods) of another class. 
 ***
+### Base Class and Derived Class
 In Java, the class which inherits the members of another class is called derived class and the class whose members are inherited is called base class. The derived class is the specialized class for the base class
 ***
 ### Types of Inheritance :
